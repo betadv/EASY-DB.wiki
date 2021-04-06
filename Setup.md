@@ -1,8 +1,7 @@
 # JSON DB
 ## 1.2.0
 
-## How to Use:
-### Creating Initial Database:
+## Creating Initial Database:
 ```js
 const jdb = require("@betadv/json-db");
 
