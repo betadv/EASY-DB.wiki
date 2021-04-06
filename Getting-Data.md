@@ -16,7 +16,7 @@ db.get("username_1");
 db.get("Entry Name");
 
 // EXAMPLE
-db.set("user_1", { name: "BetaDv", info: { isStupid:true } });
+db.set("user_1", { name: "BetaDv", info: { isStupid: true } });
 db.get("user_1.info.isStupid");
 // Result:
 // true
