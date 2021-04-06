@@ -1,0 +1,23 @@
+# JSON DB - Easy Filtering
+
+```js
+// EXAMPLE
+let i = 1
+while(i < 8) {
+  db.set("user_" + i, i)
+  i++
+}
+db.startsWith("user_");
+// Result:
+/* 
+ [
+   { entry: 'user_1', value: '1' },
+   { entry: 'user_2', value: '2' },
+   { entry: 'user_3', value: '3' },
+   { entry: 'user_4', value: '4' },
+   { entry: 'user_5', value: '5' },
+   { entry: 'user_6', value: '6' },
+   { entry: 'user_7', value: '7' }
+ ]
+ */
+```
