@@ -11,3 +11,4 @@
 ### 7. [Adding to Data](https://github.com/BetaDv/JSON-DB/wiki/Adding-to-Data)
 ### 8. [Removing from Data](https://github.com/BetaDv/JSON-DB/wiki/Removing-from-Data)
 ### 9. [Easy Filtering](https://github.com/BetaDv/JSON-DB/wiki/Easy-Filtering)
+### 10. [Database Size](https://github.com/BetaDv/JSON-DB/wiki/Database-Size)
