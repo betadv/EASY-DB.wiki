@@ -1,10 +1,14 @@
 # JSON DB - Easy Filtering
 
 ```js
+db.startsWith("key", true / false);
+// true / false is for Sorting (Optional)
+// Searches for Any Entry in the Database that Starts with: "key"
+
 // EXAMPLE
 let i = 1
 while(i < 8) {
-  db.set("user_" + i, i)
+  db.set("user_" + i, i);
   i++
 }
 db.startsWith("user_");
@@ -19,5 +23,5 @@ db.startsWith("user_");
    { entry: 'user_6', value: '6' },
    { entry: 'user_7', value: '7' }
  ]
- */
+*/
 ```
