@@ -1,6 +1,5 @@
 # JSON DB - Checking if Has Data
 
-1. Any:
 ```js
 db.has("Entry Name");
 
