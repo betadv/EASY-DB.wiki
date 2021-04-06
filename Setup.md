@@ -1,5 +1,4 @@
-# JSON DB
-## 1.2.0
+# JSON DB - Setup
 
 ## Creating Initial Database:
 ```js
