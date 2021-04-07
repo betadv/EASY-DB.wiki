@@ -9,7 +9,7 @@ db.startsWith("key", true / false);
 let i = 1
 while(i < 8) {
   db.set("user_" + i, i);
-  i++
+  b++
 }
 
 let b = 1
