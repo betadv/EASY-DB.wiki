@@ -11,6 +11,12 @@ while(i < 8) {
   db.set("user_" + i, i);
   i++
 }
+
+let b = 1
+while(b < 8) {
+  db.set("ignore_user_" + i, i);
+  i++
+}
 db.startsWith("user_");
 // Result:
 /* 
