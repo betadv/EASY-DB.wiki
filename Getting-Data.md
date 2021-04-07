@@ -1,4 +1,4 @@
-# JSON DB - Getting Data
+# EASY DB - Getting Data
 
 ## Retrieving Data:
 1. Getting Standalone Data:
