@@ -1,4 +1,4 @@
-# JSON DB - Setup
+# EASY DB - Setup
 
 ```js
 const jdb = require("@betadv/json-db");
