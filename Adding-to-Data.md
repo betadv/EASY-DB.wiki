@@ -1,6 +1,5 @@
 # JSON DB - Adding to Data
 
-## Adding to Data:
 ```js
 db.add("Entry Name", number);
 // Number Must be an Integer
