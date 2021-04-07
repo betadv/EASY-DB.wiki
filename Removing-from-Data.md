@@ -1,4 +1,4 @@
-# JSON DB - Removing from Data:
+# EASY DB - Removing from Data:
 
 ```js
 db.remove("Entry Name", number);
