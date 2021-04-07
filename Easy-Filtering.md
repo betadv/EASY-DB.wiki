@@ -1,4 +1,4 @@
-# JSON DB - Easy Filtering
+# EASY DB - Easy Filtering
 
 ```js
 db.startsWith("key", true / false);
