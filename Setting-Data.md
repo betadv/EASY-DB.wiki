@@ -1,4 +1,4 @@
-# JSON DB - Setting Data
+# EASY DB - Setting Data
 
 ```js
 db.set("Entry Name", "Entry Value");
