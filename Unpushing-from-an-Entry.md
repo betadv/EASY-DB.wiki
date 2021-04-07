@@ -1,4 +1,4 @@
-# JSON DB - Pushing to an Array
+# EASY DB - Pushing to an Array
 
 ```js
 db.unpush("Entry Name", content);
