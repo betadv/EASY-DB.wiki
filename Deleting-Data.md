@@ -1,4 +1,4 @@
-# JSON DB - Deleting Data
+# EASY DB - Deleting Data
 
 1. Standalone Data Removal:
 ```js
