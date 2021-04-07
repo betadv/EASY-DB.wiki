@@ -1,6 +1,5 @@
 # JSON DB - Pushing to an Array
 
-## Adding to Data:
 ```js
 db.push("Entry Name", content);
 // Content can Be Anything
