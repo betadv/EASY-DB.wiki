@@ -1,6 +1,5 @@
 # JSON DB - Deleting Data
 
-## Removing Data:
 1. Standalone Data Removal:
 ```js
 db.delete("Entry Name");
