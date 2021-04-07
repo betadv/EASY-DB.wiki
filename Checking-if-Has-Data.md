@@ -1,4 +1,4 @@
-# JSON DB - Checking if Has Data
+# EASY DB - Checking if Has Data
 
 ```js
 db.has("Entry Name");
