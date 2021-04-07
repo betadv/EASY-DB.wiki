@@ -1,4 +1,4 @@
-# JSON DB - Adding to Data
+# EASY DB - Adding to Data
 
 ```js
 db.add("Entry Name", number);
