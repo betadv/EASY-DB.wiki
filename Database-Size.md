@@ -1,4 +1,4 @@
-# JSON DB - Database Size
+# EASY DB - Database Size
 
 ```js
 db.dbSize();
