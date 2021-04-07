@@ -1,11 +1,11 @@
 # JSON DB - Setup
 
-## Creating Initial Database:
 ```js
 const jdb = require("@betadv/json-db");
 
 const db = new jdb();
-// OPTIONS: { path: "./database.json", liveDB: false / true }
+// OPTIONS: { path: "./database.json", liveDB: false / true, beautify: false / true }
 // ALLOWS CUSTOM PATH
+// BEAUTIFY MAKES THE DATABASE FORMATTED IF ON (DEFAULT "FALSE")
 // LIVE DB MAY ALLOW THE DATABASE TO CORRUPT EASIER
 ```
