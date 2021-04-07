@@ -1,4 +1,4 @@
-# JSON DB - Getting whole Database
+# EASY DB - Getting whole Database
 
 ```js
 db.all();
