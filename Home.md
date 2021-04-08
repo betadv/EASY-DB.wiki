@@ -12,5 +12,5 @@
 8. [Removing from Data](https://github.com/BetaDv/EASY-DB/wiki/Removing-from-Data)
 9. [Easy Filtering](https://github.com/BetaDv/EASY-DB/wiki/Easy-Filtering)
 10. [Pushing to an Array](https://github.com/BetaDv/EASY-DB/wiki/Pushing-to-an-Array)
-11. [Unpushing from an Array](https://github.com/BetaDv/EASY-DB/wiki/Unpushing-from-an-Entry)
+11. [Unpushing from an Array](https://github.com/BetaDv/EASY-DB/wiki/Unpushing-from-an-Array)
 12. [Database Size](https://github.com/BetaDv/EASY-DB/wiki/Database-Size)
