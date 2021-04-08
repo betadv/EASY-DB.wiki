@@ -9,13 +9,13 @@ db.startsWith("key", true / false);
 let i = 1
 while(i < 8) {
   db.set("user_" + i, i);
-  b++
+  i++
 }
 
 let b = 1
 while(b < 8) {
-  db.set("ignore_user_" + i, i);
-  i++
+  db.set("ignore_user_" + b, b);
+  b++
 }
 db.startsWith("user_");
 // Result:
