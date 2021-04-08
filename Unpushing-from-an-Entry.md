@@ -1,8 +1,9 @@
 # EASY DB - Pushing to an Array
 
 ```js
-db.unpush("Entry Name", content);
+db.unpush("Entry Name", content, count);
 // Content can Be Anything That Exists in the Array
+// Count Must be an Integer or "all" (Default Value is "all") (Optional Field)
 
 // EXAMPLE
 db.set("betadv", { stuff: ["PC", "Tablet" "Phone"] });
