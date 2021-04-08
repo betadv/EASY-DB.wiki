@@ -3,7 +3,7 @@
 ```js
 const edb = require("@betadv/easy-db");
 
-const db = new jdb();
+const db = new edb();
 
 let options = { 
   path: "./database.json", // MAKES THE DATABASE GO TO THE SPECIFIC PATH (DEFAULTS TO "./database.json" OR "./database.dv")
