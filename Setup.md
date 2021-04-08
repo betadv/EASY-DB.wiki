@@ -17,9 +17,13 @@ AVAILABLE OPTIONS:
 
 /*
 AVAILABLE EVENTS:
-READY, CONTENT: { code: 'LLD1x1', message: 'DB Loaded Successfuly.' }
->> MUST BE USED BEFORE <DB>.load() FUNCTION IN ORDER TO WORK
->> DOESN'T WORK WITH AUTOLOAD
+READY: {
+  CONTENT: { code: 'LLD1x1', message: 'DB Loaded Successfuly.' }
+  INFO: `
+  MUST BE USED BEFORE <DB>.load() FUNCTION IN ORDER TO WORK
+  DOESN'T WORK WITH AUTOLOAD
+  `
+};
 */
 
 /*
