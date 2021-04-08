@@ -16,19 +16,14 @@ let options = {
 
 const db = new jdb(options);
 
-/*
 let events = {
   READY: {
-    CONTENT: { code: 'LLD1x1', message: 'DB Loaded Successfuly.' }
+    CONTENT: { code: 'LLD1x1', message: 'DB Loaded Successfuly.' },
     INFO: `
     MUST BE USED BEFORE <DB>.load() FUNCTION IN ORDER TO WORK,
     DOESN'T WORK WITH AUTOLOAD,
     WITH AUTO LOAD ON, IT WILL SAY A MESSAGE WHEN SUCCESSFULY LOADED
-  `
+    `
   }
 };
-
-/*
-db.load();
-*/
 ```
