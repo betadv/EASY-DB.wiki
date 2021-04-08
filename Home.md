@@ -1,7 +1,7 @@
 # EASY DB
 ## 1.0.2
 
-## Docs Pages
+### Docs Pages
 1. [Setting the Database Up](https://github.com/BetaDv/EASY-DB/wiki/Setup)
 2. [Getting Data](https://github.com/BetaDv/EASY-DB/wiki/Getting-Data)
 3. [Setting Data](https://github.com/BetaDv/EASY-DB/wiki/Setting-Data)
