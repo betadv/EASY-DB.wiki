@@ -26,4 +26,5 @@ let events = {
     `
   }
 };
+// EVENTS ARE OPTIONAL, USEFUL FOR SOME CUSTOM SYSTEMS / CUSTOM MESSAGES
 ```
