@@ -1,8 +1,6 @@
 # EASY DB - Setup
 
 ```js
-const jdb = require("@betadv/json-db");
-
 let options = { 
   path: "./database.json", // MAKES THE DATABASE GO TO THE SPECIFIC PATH (DEFAULTS TO "./database.json" OR "./database.dv")
   encrypt: true / false, // ENCRYPT IS SELF EXPLANATORY (DEFAULTS TO "TRUE") (ALLOWS ENCRYPTED DATABASE) (EXTENSION MUST BE ".DV") (FOR JSON EXTENSION MUST BE ".JSON")
@@ -11,10 +9,12 @@ let options = {
   autoLoad: true / false // AUTO LOAD DATABASE, IF NOT ON (ANY FUNCTION USED WON'T WORK, IT WILL NOTIFY YOU), TO ENABLE FUNCTIONS TO BE USED AGAIN USE: <db>load() FUNCTION
 }
 
-// ALL OPTIONS ARE OPTIONAL
-// YOU MAY SKIP WRITING THEM
+const jdb = require("@betadv/json-db");
 
 const db = new jdb(options);
+
+// ALL OPTIONS ARE OPTIONAL
+// YOU MAY SKIP WRITING THEM
 
 let events = {
   READY: {
