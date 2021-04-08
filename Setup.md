@@ -3,7 +3,7 @@
 ```js
 const jdb = require("@betadv/json-db");
 
-const db = new jdb();
+const db = new jdb(options); // ALL OPTIONS OPTIONAL
 /*
 AVAILABLE OPTIONS: 
 { 
