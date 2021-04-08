@@ -5,8 +5,7 @@ const jdb = require("@betadv/json-db");
 
 const db = new jdb(options); // ALL OPTIONS OPTIONAL
 /*
-AVAILABLE OPTIONS: 
-{ 
+OPTIONS: { 
   path: "./database.json", // MAKES THE DATABASE GO TO THE SPECIFIC PATH (DEFAULTS TO "./database.json" OR "./database.dv")
   encrypt: true / false, // ENCRYPT IS SELF EXPLANATORY (DEFAULTS TO "TRUE") (ALLOWS ENCRYPTED DATABASE) (EXTENSION MUST BE ".DV") (FOR JSON EXTENSION MUST BE ".JSON")
   liveDB: false / true, // LIVE DB MAY MAKE THE DB SLOWER (ONLY FOR JSON DB)
