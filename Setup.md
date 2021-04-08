@@ -1,7 +1,7 @@
 # EASY DB - Setup
 
 ```js
-const jdb = require("@betadv/easy-db");
+const edb = require("@betadv/easy-db");
 
 const db = new jdb();
 
