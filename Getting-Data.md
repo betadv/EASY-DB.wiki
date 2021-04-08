@@ -1,6 +1,5 @@
 # EASY DB - Getting Data
 
-## Retrieving Data:
 1. Getting Standalone Data:
 ```js
 db.get("Entry Name");
