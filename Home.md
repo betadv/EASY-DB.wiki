@@ -1,5 +1,5 @@
 # EASY DB
-## 1.0.4
+## 1.0.5
 
 ### Docs Pages
 1. [Setting the Database Up](https://github.com/BetaDv/EASY-DB/wiki/Setup)
