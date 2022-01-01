@@ -7,7 +7,7 @@ db.unpush("Entry Name", content, count);
 
 // EXAMPLE
 db.set("betadv", { stuff: ["PC", "Tablet" "Phone"] });
-db.unpush("betadv.stuff", "TABLET");
+db.unpush("betadv.stuff", "Tablet");
 // Result:
 // ["PC", "Phone"]
 ```
